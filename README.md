@@ -4,12 +4,33 @@
   </a>
 </p>
 
-<h1 align="center">Laravel for Rust — Side Projects Starter</h1>
+<h1 align="center">Laravel for Rust: Full-Stack Rust Web App Example</h1>
 
 <p align="center">
-  A full-stack sample app built with <a href="https://laravel.com/rust">Laravel for Rust</a>, <a href="https://inertiajs.com">Inertia</a>, React, TypeScript, and Tailwind CSS.<br>
-  It ships a working newsletter tool, a background-job pipeline, and a posts module as a reference for real application code.
+  <strong>Laravel for Rust source code</strong> · Build Laravel-style web apps in Rust with Inertia, React, TypeScript, and Tailwind CSS
 </p>
+
+<p align="center">
+  <a href="https://github.com/nteej/laravel-for-rust/actions/workflows/ci.yml"><img src="https://github.com/nteej/laravel-for-rust/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
+  <img src="https://img.shields.io/badge/Rust-edition%202024-orange" alt="Rust edition 2024">
+  <img src="https://img.shields.io/badge/framework-laravel--rust%200.2-red" alt="laravel-rust 0.2">
+  <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license">
+</p>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=9znOFW6Bvg4">▶ Watch the talk</a> ·
+  <a href="https://laravel.com/blog/laravel-rust-and-laravel-cloud-for-every-framework">Official announcement</a> ·
+  <a href="https://laravel.com/rust/docs">Documentation</a> ·
+  <a href="https://github.com/nteej/laravel-for-rust/issues">Issues</a>
+</p>
+
+---
+
+This repository is the source-code implementation of the Rust introduction for the Laravel framework presented by Taylor Otwell in [this talk](https://www.youtube.com/watch?v=9znOFW6Bvg4). It is a working, full-stack example of [Laravel for Rust](https://laravel.com/rust), so you can read, run, and copy real application code instead of only watching the demo.
+
+It covers routing, session auth, validated forms, models with relationships and policies, queued jobs, events, pagination, and an Inertia + React frontend, all in one small app.
+
+**Good fit if you are looking for:** a Laravel for Rust example · a Rust web framework tutorial in the Laravel style · a Rust app with Inertia and React · a reference project for Laravel-style Rust code.
 
 <p align="center">
   <img src="resources/images/sky.webp" alt="Soft pastel sky used as the app's welcome backdrop" width="100%">
@@ -168,6 +189,8 @@ Each test runs against an isolated database that rolls back automatically, and e
 
 ## Learn more
 
+- [Taylor Otwell's talk on Rust in Laravel](https://www.youtube.com/watch?v=9znOFW6Bvg4) — the talk this repository implements
+- [Introducing Laravel for Rust](https://laravel.com/blog/laravel-rust-and-laravel-cloud-for-every-framework) — the official announcement
 - [Laravel for Rust documentation](https://laravel.com/rust/docs) — start with the [installation guide](https://laravel.com/rust/docs/installation)
 - [Routing](https://laravel.com/rust/docs/routing), [Validation](https://laravel.com/rust/docs/validation), [Models](https://laravel.com/rust/docs/models), [Queues](https://laravel.com/rust/docs/queues), [Inertia](https://laravel.com/rust/docs/inertia), [Testing](https://laravel.com/rust/docs/testing)
 - [Inertia.js documentation](https://inertiajs.com/docs/v3) for client-side APIs such as `<Form>` and `usePoll`
