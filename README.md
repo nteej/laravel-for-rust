@@ -64,6 +64,25 @@ This is a small "Side Projects" control panel, the kind you would build to send 
 | **Subscribers** | `src/http/handlers/subscribers.rs` | Paginated, user-scoped lists with eager-friendly typed queries |
 | **Posts** | `src/http/handlers/posts.rs`, `src/models/post.rs` | Full CRUD resource, policies, and feature tests you can copy into your own module |
 
+## Screenshots
+
+These are from the seeded demo app: a campaign to all 600 subscribers was queued, sent in batches, and finished in 7.4 seconds.
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/01-login.png" alt="Login page"><br><sub><b>Sign in</b> with session auth</sub></td>
+    <td width="50%"><img src="docs/screenshots/03-dashboard-sent.png" alt="Newsletter dashboard showing a sent campaign with progress and activity feed"><br><sub><b>Dashboard</b> with live campaign progress and an activity feed</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/04-posts-index.png" alt="Posts list with pagination"><br><sub><b>Posts</b>: your own posts, paginated</sub></td>
+    <td width="50%"><img src="docs/screenshots/05-post-show.png" alt="Single post page with edit and delete actions"><br><sub><b>Post detail</b> with edit and delete for the author</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/06-post-create.png" alt="New post form"><br><sub><b>New post</b> form with validation</sub></td>
+    <td width="50%"><img src="docs/screenshots/07-subscribers.png" alt="Subscribers list with segments"><br><sub><b>Subscribers</b> with customer and prospect segments</sub></td>
+  </tr>
+</table>
+
 ## Architecture
 
 Requests enter through the Laravel for Rust router, pass the `web` middleware group (session, CSRF, Inertia), and are handled by thin, resource-oriented handlers. Long-running work such as sending a campaign goes to the queue, and the frontend stays in sync through Inertia.
